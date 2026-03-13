@@ -7,25 +7,12 @@ const lora = Lora({ subsets: ["latin"], variable: '--font-sans' });
 const firaCode = Fira_Code({ subsets: ["latin"], variable: '--font-mono' });
 
 export const metadata: Metadata = {
-  title: 'Abinas Thakali | Creative Animator & Marketing Professional',
-  description: 'Portfolio of Abinas Thakali - Creative animator, motion graphics designer, and marketing professional based in Kathmandu, Nepal',
-  generator: 'v0.app',
+  title: 'Abinas Thakali',
+  description: 'Portfolio of Abinas Thakali',
+
   icons: {
-    icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
-    apple: '/apple-icon.png',
+    icon: '/logo-black.png',
+    apple: '/logo-black.png',
   },
 }
 
