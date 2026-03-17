@@ -1,6 +1,6 @@
 'use client'
 
-import { Mail, Linkedin, Instagram } from 'lucide-react'
+import { Mail, Linkedin, Instagram, Download } from 'lucide-react'
 import Image from 'next/image'
 import { motion, Variants } from 'framer-motion'
 
@@ -21,8 +21,8 @@ const marqueeTools = [...tools, ...tools]
 
 const socialLinks = [
   { icon: Mail, href: 'mailto:abinasthakali777@gmail.com', label: 'Email' },
-  { icon: Linkedin, href: '#', label: 'LinkedIn' },
-  { icon: Instagram, href: '#', label: 'Instagram' },
+  { icon: Linkedin, href: 'https://www.linkedin.com/in/abinasthakali', label: 'LinkedIn' },
+  { icon: Instagram, href: 'https://www.instagram.com/thakali777', label: 'Instagram' },
 ]
 
 const containerVariants: Variants = {
@@ -66,7 +66,7 @@ export default function About() {
           variants={itemVariants}
         >
           {/* Left – Bio Text */}
-          <div className="flex-1 max-w-xl">
+          <div className="flex-1 max-w-xl flex flex-col items-center lg:items-start text-center lg:text-left">
             <p className="text-[1.75rem] md:text-[2.1rem] font-bold leading-[1.3] tracking-normal text-foreground">
               I&apos;m Abinas, a{' '}
               <span
@@ -105,6 +105,33 @@ export default function About() {
               >Design</span>
               .
             </p>
+
+            <motion.div 
+              className="mt-10"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.5, duration: 0.6 }}
+            >
+              <a
+                href="/abinas_thakali_cv.pdf"
+                download="abinas_thakali_cv.pdf"
+                className="inline-flex items-center gap-2 px-8 py-3 rounded-full border-2 font-semibold transition-all duration-300 hover:scale-105"
+                style={{ borderColor: GOLD, color: GOLD }}
+                onMouseEnter={e => {
+                  e.currentTarget.style.backgroundColor = GOLD;
+                  e.currentTarget.style.color = '#fff';
+                  e.currentTarget.style.boxShadow = `0 0 20px ${GOLD}66`;
+                }}
+                onMouseLeave={e => {
+                  e.currentTarget.style.backgroundColor = 'transparent';
+                  e.currentTarget.style.color = GOLD;
+                  e.currentTarget.style.boxShadow = 'none';
+                }}
+              >
+                <Download className="w-5 h-5" />
+                Download Resume
+              </a>
+            </motion.div>
           </div>
 
           {/* Right – Photo with animated frame */}
@@ -133,7 +160,7 @@ export default function About() {
                 src="/aboutme.jpeg"
                 alt="Abinas Thakali"
                 fill
-                className="object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"
+                className="object-cover object-top grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"
                 priority
               />
               <div
@@ -179,6 +206,16 @@ export default function About() {
           <div className="space-y-10">
             {[
               {
+                title: 'Ticketing Officer',
+                period: 'Dec 2023 – Nov 2025',
+                company: 'Weboo Travels & Tours · Kathmandu, Nepal',
+                bullets: [
+                  'Trained new staff on reservation workflows, ticketing procedures, and airline coordination.',
+                  'Addressed and resolved ticketing discrepancies with airline teams to minimise disruption to passengers.',
+                  'Provided consistent, detail-oriented service to a large customer base across domestic and international ticketing.',
+                ],
+              },
+              {
                 title: 'Animator Intern',
                 period: 'Jul 2022 – Oct 2022',
                 company: 'My Second Teacher (MST) · Kathmandu, Nepal',
@@ -208,9 +245,9 @@ export default function About() {
                   'Delivered professional, high-volume customer service with accuracy and attention to detail',
                 ],
               },
-            ].map((role) => (
+            ].map((role, i) => (
               <div
-                key={role.title}
+                key={`${role.title}-${i}`}
                 className="border-l-2 pl-6 group transition-all duration-300 hover:pl-8 rounded-r-lg hover:bg-card/50 py-4 -ml-px cursor-default"
                 style={{ borderColor: GOLD }}
               >

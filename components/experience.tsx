@@ -3,6 +3,18 @@ import { Briefcase, Calendar } from 'lucide-react'
 export default function Experience() {
   const experiences = [
     {
+      title: 'Ticketing Officer',
+      company: 'Weboo Travels & Tours',
+      period: 'Dec 2023 – Nov 2025',
+      location: 'Kathmandu, Nepal',
+      descriptions: [
+        'Trained new staff on reservation workflows, ticketing procedures, and airline coordination.',
+        'Addressed and resolved ticketing discrepancies with airline teams to minimise disruption to passengers.',
+        'Provided consistent, detail-oriented service to a large customer base across domestic and international ticketing.',
+      ],
+      color: 'primary',
+    },
+    {
       title: 'Animator Intern',
       company: 'My Second Teacher (MST)',
       period: 'July 2022 – October 2022',
@@ -12,7 +24,7 @@ export default function Experience() {
         'Worked within a creative team to translate learning objectives into clear, engaging visual content',
         'Managed post-production pipeline including editing, colour correction and final delivery',
       ],
-      color: 'primary',
+      color: 'secondary',
     },
     {
       title: 'Marketing Officer',
@@ -24,7 +36,7 @@ export default function Experience() {
         'Produced branded visual assets and managed social media channels using Adobe Illustrator and Photoshop',
         'Coordinated directly with international clients and tour operators to plan and confirm travel itineraries',
       ],
-      color: 'secondary',
+      color: 'accent',
     },
     {
       title: 'Ticketing Officer',
@@ -36,7 +48,7 @@ export default function Experience() {
         'Resolved booking complications in coordination with airline representatives, maintaining operational continuity',
         'Delivered professional, high-volume customer service with accuracy and attention to detail',
       ],
-      color: 'accent',
+      color: 'primary',
     },
   ]
 

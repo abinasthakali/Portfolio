@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion'
 import Image from 'next/image'
-import { Star } from 'lucide-react'
+import { Star, Asterisk } from 'lucide-react'
 
 const GOLD = '#C8912A'
 
@@ -61,7 +61,10 @@ export default function Hero() {
       </div>
 
       {/* Center container — boy + floating icons all positioned relative to him */}
-      <div className="relative flex items-center justify-center" style={{ width: 560, height: 600 }}>
+      <div 
+        className="relative flex items-center justify-center scale-[0.65] sm:scale-90 md:scale-100 origin-center -translate-y-[5%] md:translate-y-0" 
+        style={{ width: 560, height: 600 }}
+      >
 
         {/* Floating icons — absolutely positioned relative to center */}
         {floatingIcons.map((icon) => (
@@ -143,10 +146,11 @@ export default function Hero() {
       </div>
 
       {/* Bottom Content Row */}
-      <div className="absolute bottom-10 left-0 w-full px-10 flex justify-between items-end overflow-hidden">
+      <div className="absolute bottom-6 md:bottom-10 left-0 w-full px-6 md:px-10 flex justify-between items-end overflow-hidden">
         {/* Circular Rotating "CONNECT" text */}
-        <motion.div
-          className="relative w-24 h-24 flex items-center justify-center shrink-0"
+        <motion.a
+          href="mailto:abinasthakali777@gmail.com"
+          className="relative w-24 h-24 flex items-center justify-center shrink-0 cursor-pointer hover:scale-110 transition-transform duration-300"
           initial={{ opacity: 0, scale: 0.5 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ delay: 2 }}
@@ -167,24 +171,25 @@ export default function Hero() {
               </text>
             </svg>
           </motion.div>
-          <Star className="w-6 h-6 text-foreground/20" />
-        </motion.div>
+          <Asterisk className="w-6 h-6 text-foreground/20 animate-[spin_3s_linear_infinite]" />
+        </motion.a>
 
         {/* OPEN TO WORK Badge */}
-        <motion.div
-          className="flex items-center gap-4 text-right shrink-0"
+        <motion.a
+          href="mailto:abinasthakali777@gmail.com"
+          className="flex items-center gap-4 text-right shrink-0 cursor-pointer group"
           initial={{ opacity: 0, x: 20 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ delay: 2 }}
         >
-          <div className="flex flex-col">
-            <span className="text-xl font-bold uppercase tracking-tight">Open to work</span>
+          <div className="flex flex-col group-hover:-translate-x-1 transition-transform duration-300">
+            <span className="text-xl font-bold uppercase tracking-tight group-hover:text-[#C8912A] transition-colors duration-300">Open to work</span>
             <span className="text-xs text-foreground/40 font-medium">Based in Nepal</span>
           </div>
-          <div className="w-10 h-10 rounded-full border border-foreground/10 flex items-center justify-center">
-            <Star className="w-5 h-5 text-foreground/80" />
+          <div className="w-10 h-10 rounded-full border border-foreground/10 flex items-center justify-center group-hover:border-[#C8912A]/50 group-hover:bg-[#C8912A]/10 transition-colors duration-300">
+            <Asterisk className="w-5 h-5 text-foreground/80 group-hover:text-[#C8912A] transition-colors duration-300 animate-[spin_4s_linear_infinite]" />
           </div>
-        </motion.div>
+        </motion.a>
       </div>
     </section>
   )

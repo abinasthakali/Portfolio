@@ -24,28 +24,28 @@ export default function Navigation() {
 
   return (
     <nav className="fixed top-0 w-full bg-background z-50">
-      <div className="max-w-6xl mx-auto px-6 py-6 flex justify-between items-center">
-        <Link
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 py-4 sm:py-6 flex justify-between items-center">
+        <a
           href="/"
-          className="text-2xl font-bold tracking-wider transition"
+          className="text-xl sm:text-2xl font-bold tracking-wider transition"
           style={{ color: 'inherit' }}
           onMouseEnter={e => (e.currentTarget.style.color = '#C8912A')}
           onMouseLeave={e => (e.currentTarget.style.color = '')}
         >
           ABINAS THAKALI
-        </Link>
-        <div className="flex items-center gap-8">
-          <Link
+        </a>
+        <div className="flex items-center gap-4 sm:gap-8">
+          <a
             href="/"
-            className="text-lg font-semibold tracking-wide transition"
+            className="text-sm sm:text-lg font-semibold tracking-wide transition"
             onMouseEnter={e => (e.currentTarget.style.color = '#C8912A')}
             onMouseLeave={e => (e.currentTarget.style.color = '')}
           >
             HOME
-          </Link>
+          </a>
           <Link
             href="/about"
-            className="text-lg font-semibold tracking-wide transition"
+            className="text-sm sm:text-lg font-semibold tracking-wide transition"
             onMouseEnter={e => (e.currentTarget.style.color = '#C8912A')}
             onMouseLeave={e => (e.currentTarget.style.color = '')}
           >

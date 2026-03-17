@@ -43,9 +43,9 @@ export default function Skills() {
           {skillCategories.map((category, i) => (
             <div key={i} className="group">
               <div className={`bg-gradient-to-br ${category.color}/10 to-transparent border border-border rounded-lg p-8 hover:border-${category.color} transition`}>
-                <div className="flex items-center justify-between mb-4">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
                   <h3 className="text-xl font-semibold text-foreground">{category.title}</h3>
-                  <span className="text-sm px-3 py-1 bg-primary/20 text-primary rounded-full">{category.level}</span>
+                  <span className="text-sm px-3 py-1 bg-primary/20 text-primary rounded-full w-fit">{category.level}</span>
                 </div>
 
                 <div className="flex flex-wrap gap-3">
