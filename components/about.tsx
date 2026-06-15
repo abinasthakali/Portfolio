@@ -9,14 +9,12 @@ const GOLD = '#C8912A'
 const tools = [
   { name: 'Photoshop', logo: '/Photoshop-logo.png' },
   { name: 'Illustrator', logo: '/Illustrator-Logo-2015.png' },
-  { name: 'Photoshop', logo: '/Photoshop-logo.png' },
-  { name: 'Illustrator', logo: '/Illustrator-Logo-2015.png' },
-  { name: 'Photoshop', logo: '/Photoshop-logo.png' },
-  { name: 'Illustrator', logo: '/Illustrator-Logo-2015.png' },
+  { name: 'Microsoft Office', logo: '/microsoft-office.png' },
+  { name: 'Figma', logo: '/figma.png' },
 ]
 
-// Duplicate array so marquee loops seamlessly
-const marqueeTools = [...tools, ...tools]
+// Repeat enough times so the marquee looks full
+const marqueeTools = [...tools, ...tools, ...tools]
 
 const socialLinks = [
   { icon: Mail, href: 'mailto:abinasthakali777@gmail.com', label: 'Email' },
@@ -276,10 +274,43 @@ export default function About() {
           </div>
         </motion.div>
 
+        {/* ── Skills — Infinite Marquee ── */}
+        <motion.div
+          className="border-t border-border pt-20"
+          variants={itemVariants}
+        >
+          <h3 className="text-2xl font-bold mb-10">Skills</h3>
+          <div className="relative overflow-hidden w-full">
+            <div className="absolute left-0 top-0 h-full w-12 z-10 pointer-events-none"
+              style={{ background: 'linear-gradient(to right, var(--background), transparent)' }} />
+            <div className="absolute right-0 top-0 h-full w-12 z-10 pointer-events-none"
+              style={{ background: 'linear-gradient(to left, var(--background), transparent)' }} />
+            <div
+              className="flex gap-4 py-2"
+              style={{ animation: 'marquee 24s linear infinite', width: 'max-content' }}
+              onMouseEnter={e => ((e.currentTarget as HTMLElement).style.animationPlayState = 'paused')}
+              onMouseLeave={e => ((e.currentTarget as HTMLElement).style.animationPlayState = 'running')}
+            >
+              {marqueeTools.map((tool, i) => (
+                <div
+                  key={i}
+                  className="flex-shrink-0 flex items-center gap-3 px-4 py-3 rounded-xl border border-border bg-card hover:border-[#C8912A] hover:shadow-[0_0_14px_#C8912A33] hover:scale-105 transition-all duration-300 cursor-default"
+                >
+                  <img src={tool.logo} alt={tool.name} className="w-7 h-7 object-contain flex-shrink-0" />
+                  <span className="text-sm font-medium text-foreground/80 whitespace-nowrap">{tool.name}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </motion.div>
+
         {/* ── Let's Connect ── */}
         <motion.div
           className="border-t border-border pt-20 pb-20 text-center space-y-8"
-          variants={itemVariants}
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: '-60px' }}
+          transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
         >
           <div>
             <h2 className="text-3xl font-bold mb-4">Let&apos;s Connect</h2>
