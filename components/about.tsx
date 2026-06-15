@@ -107,7 +107,7 @@ export default function About() {
               transition={{ delay: 0.5, duration: 0.6 }}
             >
               <a
-                href="/Abinas_Thakali_CV.pdf"
+                href="/resumeabinas.pdf"
                 download="Abinas_Thakali_CV.pdf"
                 className="inline-flex items-center gap-2 px-8 py-3 rounded-full border-2 font-semibold transition-all duration-300 hover:scale-105"
                 style={{ borderColor: GOLD, color: GOLD }}
