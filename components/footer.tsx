@@ -13,7 +13,7 @@ export default function Footer() {
               AT
             </div>
             <p className="text-muted-foreground">
-              Creative animator & marketing professional
+              Tourism professional in client correspondence, marketing & tour operations
             </p>
           </div>
 

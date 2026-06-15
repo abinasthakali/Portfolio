@@ -3,23 +3,23 @@ export default function Skills() {
     {
       title: 'Adobe Creative Suite',
       level: 'Advanced',
-      skills: ['Illustrator', 'Photoshop', 'Premiere Pro', 'After Effects'],
+      skills: ['Illustrator', 'Photoshop'],
       color: 'from-primary',
     },
     {
-      title: 'Animation & Motion',
-      level: 'Intermediate',
-      skills: ['2D Animation', 'Motion Graphics', 'Video Editing', 'Post-Production'],
+      title: 'Marketing & Content',
+      level: 'Experienced',
+      skills: ['Digital Campaign Management', 'Social Media Content', 'Brand Visual Design'],
       color: 'from-secondary',
     },
     {
-      title: 'Marketing & Content',
-      level: 'Intermediate',
-      skills: ['Digital Campaigns', 'Social Media', 'Brand Design', 'Content Strategy'],
+      title: 'Tour Operations',
+      level: 'Experienced',
+      skills: ['Itinerary Planning', 'Booking Coordination', 'Client Correspondence', 'Vendor & Partner Liaison'],
       color: 'from-accent',
     },
     {
-      title: 'Business Tools',
+      title: 'MS Office Suite',
       level: 'Proficient',
       skills: ['Microsoft Word', 'Excel', 'PowerPoint'],
       color: 'from-primary',
@@ -29,8 +29,7 @@ export default function Skills() {
   const languages = [
     { name: 'Nepali', level: 'Native' },
     { name: 'English', level: 'Fluent' },
-    { name: 'Hindi', level: 'Fluent (Conversational)' },
-    { name: 'Dutch', level: 'Beginner (A1)' },
+    { name: 'Hindi', level: 'Intermediate' },
   ]
 
   return (
@@ -66,7 +65,7 @@ export default function Skills() {
         {/* Languages */}
         <div className="bg-card border border-border rounded-lg p-8">
           <h3 className="text-2xl font-semibold mb-8">Languages</h3>
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid md:grid-cols-3 gap-6">
             {languages.map((lang, i) => (
               <div key={i} className="space-y-2">
                 <div className="font-semibold text-foreground">{lang.name}</div>
@@ -76,7 +75,7 @@ export default function Skills() {
                     className={`h-full bg-gradient-to-r ${
                       lang.level === 'Native'
                         ? 'from-primary to-accent'
-                        : lang.level === 'Fluent' || lang.level === 'Fluent (Conversational)'
+                        : lang.level === 'Fluent'
                           ? 'from-accent to-secondary'
                           : 'from-secondary to-primary'
                     }`}
@@ -85,10 +84,8 @@ export default function Skills() {
                         lang.level === 'Native'
                           ? '100%'
                           : lang.level === 'Fluent'
-                            ? '95%'
-                            : lang.level === 'Fluent (Conversational)'
-                              ? '75%'
-                              : '30%',
+                            ? '90%'
+                            : '55%',
                     }}
                   ></div>
                 </div>

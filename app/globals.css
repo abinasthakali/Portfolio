@@ -10,19 +10,19 @@
   --card-foreground: #000000;
   --popover: #ffffff;
   --popover-foreground: #000000;
-  --primary: #6366f1;
+  --primary: #C8912A;
   --primary-foreground: #ffffff;
-  --secondary: #ec4899;
+  --secondary: #C8912A;
   --secondary-foreground: #ffffff;
   --muted: #e5e5e5;
   --muted-foreground: #737373;
-  --accent: #06b6d4;
+  --accent: #C8912A;
   --accent-foreground: #ffffff;
   --destructive: #ef4444;
   --destructive-foreground: #ffffff;
   --border: #e5e5e5;
   --input: #f5f5f5;
-  --ring: #6366f1;
+  --ring: #C8912A;
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -31,12 +31,12 @@
   --radius: 0.625rem;
   --sidebar: #ffffff;
   --sidebar-foreground: #000000;
-  --sidebar-primary: #6366f1;
+  --sidebar-primary: #C8912A;
   --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: #06b6d4;
+  --sidebar-accent: #C8912A;
   --sidebar-accent-foreground: #ffffff;
   --sidebar-border: #e5e5e5;
-  --sidebar-ring: #6366f1;
+  --sidebar-ring: #C8912A;
 }
 
 .dark {
@@ -46,32 +46,32 @@
   --card-foreground: #ffffff;
   --popover: #1a1a1a;
   --popover-foreground: #ffffff;
-  --primary: #6366f1;
+  --primary: #C8912A;
   --primary-foreground: #ffffff;
-  --secondary: #ec4899;
+  --secondary: #C8912A;
   --secondary-foreground: #ffffff;
   --muted: #404040;
   --muted-foreground: #a1a1a1;
-  --accent: #06b6d4;
-  --accent-foreground: #000000;
+  --accent: #C8912A;
+  --accent-foreground: #ffffff;
   --destructive: #ef4444;
   --destructive-foreground: #ffffff;
   --border: #333333;
   --input: #262626;
-  --ring: #6366f1;
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
+  --ring: #C8912A;
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
   --sidebar: #1a1a1a;
   --sidebar-foreground: #ffffff;
-  --sidebar-primary: #6366f1;
+  --sidebar-primary: #C8912A;
   --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: #06b6d4;
-  --sidebar-accent-foreground: #000000;
+  --sidebar-accent: #C8912A;
+  --sidebar-accent-foreground: #ffffff;
   --sidebar-border: #333333;
-  --sidebar-ring: #6366f1;
+  --sidebar-ring: #C8912A;
 }
 
 @theme inline {
@@ -150,7 +150,7 @@
 .hero-blob-1 {
   width: 500px;
   height: 500px;
-  background: radial-gradient(circle, #6366f1, #ec4899);
+  background: radial-gradient(circle, #C8912A, #a06a1a);
   top: -10%;
   left: -10%;
   animation-delay: 0s;
@@ -159,7 +159,7 @@
 .hero-blob-2 {
   width: 400px;
   height: 400px;
-  background: radial-gradient(circle, #06b6d4, #6366f1);
+  background: radial-gradient(circle, #C8912A88, #C8912A44);
   top: 30%;
   right: -8%;
   animation-delay: -4s;
@@ -169,7 +169,7 @@
 .hero-blob-3 {
   width: 350px;
   height: 350px;
-  background: radial-gradient(circle, #C8912A, #ec4899);
+  background: radial-gradient(circle, #C8912A, #a06a1a);
   bottom: -5%;
   left: 30%;
   animation-delay: -7s;
